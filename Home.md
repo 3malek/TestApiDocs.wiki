@@ -10,7 +10,7 @@ The Task RESTful application provides API resources that enable you to:
 
 ## Getting started guide
 
-The API returns request responses in JSON format. When an API request returns an error, it is sent in the JSON response as an error key.
+The API returns request responses in JSON format.
 
 A sample task is already provided in the database with status set to CANCELLED.  This can be viewed via the /tasks endpoint (GET).
 
